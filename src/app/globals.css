@@ -5,6 +5,15 @@
   --foreground: #171717;
 }
 
+@layer base {
+  :root {
+    --color-primary: #2563eb;
+    --color-bg-hover: #f3f4f6;
+    --radius-interactive: 0.5rem;
+    --spacing-focus: 2px;
+  }
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
